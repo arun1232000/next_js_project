@@ -1,0 +1,45 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "name": "john wick1232",
+      "email": "john123@gmail.com",
+      "phone": "999999999999"
+    },
+    {
+      "id": "2",
+      "name": "dhoni34",
+      "email": "dhoni@gmail.com",
+      "phone": "749983732"
+    },
+    {
+      "id": "3",
+      "name": "peter parker",
+      "email": "peter@gmail.com",
+      "userId": "1",
+      "phone": "26398743264"
+    },
+    {
+      "id": "4",
+      "name": "sachin",
+      "email": "sachin@gmail.com",
+      "userId": "1",
+      "phone": "39494327"
+    },
+    {
+      "id": "5",
+      "name": "kohli",
+      "email": "kohli@gmail.com",
+      "userId": "1",
+      "phone": "98797"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "email": "user1@gmail.com",
+      "password": "user1"
+    }
+  ]
+}
